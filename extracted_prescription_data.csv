@@ -1,0 +1,13 @@
+Patient Name,UHID,Age,Phone Number,Sex,Doctor's Name,Department,Consultation Date,Diagnostics Advised,Diagnostic Test(s),Diagnostics Reason,Admission Advised,Admission Reason
+N M SAROJANI,9000000388778,81 Y 11 M,9493116463,FEMALE,Dr. Jagadeesh Babu K,Cardiology,01/04/2025 08:24,Not Found,Not Found,Not Found,Not Found,Not Found
+MT JEEVAN REDDY,910000012524,32 Y B M 16 D,9494360493,MALE,Dr. Sreekanth Yerram,Cardiology,29/03/2025 14:05,Yes,ECG,Epigastric discomfort,No,Not Found
+MARVATH BINGI,000000233238,4 Y 11 M 10 D,9849679463,MALE,Dr. Jagadeesh Babu K,Cardiology,01/04/2025,Yes,Holter - 48 hours,Not Found,Yes,ECG/S PNA/CL Clean/20 Echo
+Mr. Pariyath Bingi,000000322238,47 Y M 10 D,9849679463,Male,Dr. Jagadeesh Babu K,Cardiology,01/04/2025,Yes,"2D Echo, HOLTER - 48 hours",Not Found,No,Not Found
+Ms Madhavee Latha,10000072519,58 Y 11 M,9949590762,Female,Dr. Jagadeesh Babu K,Cardiology,01/04/2023 11:41,Yes,"ECG, 2D Echo",Not Found,Not Found,Not Found
+Mr. SharatRao Chepyala,Not Found,27 D,9959918818,Male,Dr. Jagadeesh Babu K,Not Found,25/03/2025,Yes,"CSR, ECG, HbA1c, LSP, S.Creat, S.Elect, Lipid Profile",Not Found,Not Found,Not Found
+Ms Baby Rayankula,9000004010380,70 Y 3 M,9440182100,Female,Dr. Jagadeesh Babu K,Cardiology,01/04/2025,Yes,"ECG, 2D Echo, S. creat, S. Electrolytes, LFT, S. RNP, CRP, TSH, CXR-PA, D3",Not Found,No,Not Found
+Mr K Bala Srinivas,900000197358,50 Y 8 M 9 D,9441805959,Male,Dr. Jagadeesh Babu K,Cardiology,05/05/2025 14:03,Yes,CAG,Not Found,Not Found,Not Found
+Mr Venkata Durga Rao Kotipalli,900000323734,65 Y 5 M 26 D,9866033024,Male,Dr. Jagadeesh Babu K,Cardiology,05/05/2025 14:56,Yes,"CAT, CATH + graft angiogram",Exertional angina,No,Not Found
+MAHABALESHWARAPPA GANIGARU,912504264064,71 Y 2 M 25 D,8297093342,MALE,Dr. Raghava Raju P,Cardiology,26/04/2025,Yes,"CAG (SVD), PCI (AD HOC)","Inter-scapular pain, Neck pain, Vomiting",Yes,Admitted in Aster-Prime Hospital
+MAHABALESHWARAPPA GANIGARU,912000096793,71 Y 11 M 25 D,8297093342,MALE,Dr. Raghava Raju P,Cardiology,26/04/2025,Yes,"CAD, CAG, PCI","Inter scapular pain, Neck pain, Vomiting",Yes,Admitted in Aster-Prime Hospital
+VEENA MUTREJA,01470000520799,14-09-2025,16-06-2025,1,IPD,75.1,Female,Spouse,Private,Cdr40316A,00000021399,SUBHASH KUMAR MUTREJA,9370725676,"REF FROM PARAS, C/O RIGHT BREAST LUMP","SIMPLE/RADICAL/MODIFIED RADICAL MASTECTOMY, AXILLARY DISSECTION ALONE, LOCAL FLAP RECONSTRUCTION, RECONSTRUCTION WITH ANATOMICAL CLOSURE",NA,SURGICAL ONCOLOGY,"REF FROM PARAS, C/O RIGHT BREAST LUMP",Not Found
